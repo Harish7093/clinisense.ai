@@ -1,0 +1,82 @@
+Apollo V0.1 4B Thinking
+
+Preamble
+
+This License governs the use of the accompanying machine learning model, its weights, source code, and any associated materials (collectively, the "Model"). By accessing, downloading, copying, modifying, or otherwise using the Model in any manner, You ("Licensee") irrevocably accept and agree to be bound by all the terms and conditions of this License. If You do not agree with any term of this License, You are prohibited from and must immediately cease all use of the Model.
+
+1. Definitions
+
+"Licensor" refers to AllThingsIntel, the author and copyright holder of the Model.
+
+"Model" refers to the machine learning model(s), including but not limited to its architecture, trained weights, algorithms, source code, documentation, and any other accompanying materials provided by the Licensor.
+
+"Outputs" refers to any and all content, data, information, or other material generated, returned, or produced by the Model in response to input from a user.
+
+"Use" refers to any and all forms of interaction with the Model, including but not limited to running the model for inference, generating Outputs, training, fine-tuning, quantizing, hosting it on a server, providing it as part of a service (e.g., via an API), or integrating it into any software or hardware.
+
+"Derivative Work" refers to any work based on or derived from the Model, including, without limitation:
+(i) any modifications to the Model's architecture or code;
+(ii) fine-tuned, quantized, or retrained versions of the Model;
+(iii) any other machine learning model that is trained, fine-tuned, or otherwise improved using the Model or any of its Outputs as a data source; and
+(iv) any software, product, or service whose primary function is enabled by or could not be provided without the Use of the Model or its Outputs.
+
+"Commercial Purpose" refers to any Use of the Model or any Derivative Work that is primarily intended for or directed toward commercial advantage or monetary compensation. This includes, but is not limited to:
+(a) selling, licensing, or renting the Model, its Outputs, or any Derivative Work;
+(b) use in a product or service offered for a fee or in connection with any other paid offering;
+(c) use to generate content for any revenue-generating activity (e.g., ad-supported websites, corporate marketing, content creation for sale);
+(d) use by or on behalf of any for-profit entity within the scope of its business operations, including internal research, development, or production processes; and
+(e) use by any non-profit or governmental entity for any purpose other than public-facing, non-monetized academic research or public education.
+
+"Competing Product" refers to any machine learning model that performs a similar core function to the Model and is made available to third parties, regardless of whether it is offered for a fee.
+
+2. Grant of License
+
+2.1. Subject to Your strict adherence to all terms and conditions of this License, the Licensor grants You a worldwide, non-exclusive, non-transferable, royalty-free, revocable license to Use and create Derivative Works of the Model strictly for Non-Commercial Purposes.
+
+2.2. No Other Rights: No rights or licenses are granted by implication, estoppel, or otherwise, except for those expressly granted in this Section 2.1.
+
+3. Absolute Prohibitions and Restrictions
+
+Commercial Use Strictly Prohibited: The Use of the Model or any Derivative Work for any Commercial Purpose is strictly prohibited. To inquire about a commercial license, contact the Licensor at AllThingsIntel@gmail.com. Any commercial use is only permitted after the execution of a separate, written commercial license explicitly granted by the Licensor.
+
+License Propagation: You must include a complete and unmodified copy of this License with any distribution of the Model or any Derivative Work. Any Derivative Work You create is automatically and irrevocably governed by this License.
+
+Anti-Competition: You are expressly prohibited from using the Model or its Outputs to develop, train, evaluate, or improve any Competing Product.
+
+Downstream Responsibility: If You make the Model or any Derivative Work available to third parties (e.g., through an API or application), You must ensure that such third parties agree to and are contractually bound by terms no less restrictive than this License before they are granted access. You agree that You are directly and fully liable for any breach of this License by Your downstream users.
+
+4. User Obligations and Total Assumption of Responsibility
+
+Acceptable Use: You shall not Use the Model or its Outputs for any activity that: (i) violates any applicable local, state, national, or international law or regulation; (ii) exploits, harms, or attempts to harm minors in any way; (iii) generates or disseminates verifiably false information with the intent to deceive or harm others; (iv) generates or disseminates content that is hateful, harassing, defamatory, violent, or pornographic; or (v) is related to the development, proliferation, or use of any military application, including but not limited to weapons, surveillance, or warfare.
+
+Sole Responsibility: You are solely responsible for Your Use of the Model, for all Outputs you generate, and for ensuring compliance with all applicable laws and regulations. The Model is provided without any safety mechanisms or content filters, and the implementation of such safeguards is exclusively Your responsibility.
+
+Full Assumption of Risk: You acknowledge that the Model can produce inaccurate, biased, harmful, or otherwise undesirable Outputs. You knowingly and freely assume all risks associated with the Use of the Model.
+
+5. Disclaimer of All Warranties
+
+THE MODEL IS PROVIDED "AS IS" AND "AS AVAILABLE," WITH ALL FAULTS AND WITHOUT WARRANTY OF ANY KIND. THE LICENSOR EXPRESSLY DISCLAIMS ALL WARRANTIES, WHETHER EXPRESS, IMPLIED, STATUTORY, OR OTHERWISE, WITH RESPECT TO THE MODEL, INCLUDING BUT NOT LIMITED TO ANY IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, AND NON-INFRINGEMENT.
+
+6. Limitation of Liability
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL THE LICENSOR BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE MODEL OR THE USE OR OTHER DEALINGS IN THE MODEL. THIS LIMITATION SHALL APPLY REGARDLESS OF THE THEORY OF LIABILITY, BUT IT SHALL NOT APPLY TO DAMAGES CAUSED BY THE LICENSOR'S GROSS NEGLIGENCE OR WILLFUL MISCONDUCT.
+
+7. Indemnification
+
+You agree to defend, indemnify, and hold harmless the Licensor, its affiliates, and its personnel from and against any and all claims, damages, losses, liabilities, costs, and expenses (including reasonable attorney's fees) arising from: (i) Your Use of the Model or any Derivative Work; (ii) Your violation of any term of this License; (iii) Your violation of any third-party right, including any copyright, intellectual property, or privacy right; or (iv) any claim that any Output You generated caused damage to a third party.
+
+8. Termination
+
+Your rights under this License will terminate automatically and without notice if You fail to comply with any of its terms. Upon termination, You must immediately cease all Use of the Model and destroy all copies of the Model and any Derivative Works in Your possession, custody, or control.
+
+9. General Provisions
+
+Governing Law and Jurisdiction: This License shall be governed by and construed in accordance with the laws of the applicable jurisdiction, without regard to its conflict of law principles. The parties irrevocably consent to the exclusive jurisdiction of the courts of competent jurisdiction for any dispute arising out of or relating to this License.
+
+Injunctive Relief: You acknowledge that any breach of this License would cause the Licensor irreparable harm for which monetary damages would be inadequate. Accordingly, you agree that the Licensor shall be entitled to seek equitable relief, including an injunction and specific performance, without the need to post a bond or other security, in addition to any other remedies available at law.
+
+Severability: If any provision of this License is held to be unenforceable or invalid, such provision will be modified to accomplish its objectives to the greatest extent possible under applicable law, and the remaining provisions will continue in full force and effect.
+
+No Waiver: The failure of the Licensor to enforce any right or provision of this License will not be deemed a waiver of such right or provision.
+
+Entire Agreement: This License constitutes the entire agreement between You and the Licensor concerning its subject matter and supersedes all prior and contemporaneous agreements, proposals, or representations, written or oral.
